@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Spot Hotel - Mbale City, Uganda</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts: Lora (Headings) and Poppins (Body) -->
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Link to the external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- 1. HEADER & NAVIGATION -->
+    <header class="header">
+        <div class="container nav-content">
+            <a href="#home" class="logo">
+                <!-- Using an inline SVG of the logo found in uploaded images for best quality and reliability -->
+                <svg width="40" height="40" viewBox="0 0 100 100" fill="none" xmlns="" style="display: inline-block; vertical-align: middle;">
+                    <g opacity="0.9">
+                        <!-- Outer Decorative Swirl (Dark Brown) -->
+                        <path d="M50 8C27.9086 8 10 25.9086 10 48C10 70.0914 27.9086 88 50 88C72.0914 88 90 70.0914 90 48C90 25.9086 72.0914 8 50 8Z" stroke="#8B4513" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                        <!-- Inner Circle (Dark Brown) -->
+                        <circle cx="50" cy="48" r="18" stroke="#8B4513" stroke-width="2" fill="none"/>
+                        <!-- Map Pin (Gold/Yellow background) -->
+                        <circle cx="50" cy="48" r="14" fill="#FFD700"/>
+                        <!-- Green Location Icon -->
+                        <path d="M50 43C48.3431 43 47 44.3431 47 46C47 47.6569 50 51 50 51C50 51 53 47.6569 53 46C53 44.3431 51.6569 43 50 43Z" fill="#228B22"/>
+                    </g>
+                </svg>
+                <span style="font-family: var(--font-heading); font-size: 1.5em; font-weight: 700; color: var(--color-primary); margin-left: 5px;">The Spot Hotel</span>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#booking">Book Now</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 4. HOME SECTION (HERO) -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <!-- START: UPDATED TEXT FOR CLARITY -->
+                <h1>Your Ultimate Retreat in Mbale City</h1>
+                <p>
+                    Discover unparalleled comfort and exceptional service at</p>
+                    <p id="spot">The Spot Hotel.</p>
+                   <p> We are the perfect destination for both business and leisure travelers in Uganda.</p>
+                <!-- END: UPDATED TEXT FOR CLARITY -->
+                <a href="#booking" class="btn btn-primary">Book Your Unforgettable Stay</a>
+            </div>
+        </section>
+
+        <!-- 5. HIGHLIGHTS / INTRO SECTION -->
+        <section id="highlights" class="section-light">
+            <div class="container text-center">
+                <h2 class="section-heading">Why Choose The Spot Hotel?</h2>
+                <div class="highlights-grid">
+                    <div class="highlight-card">
+                        <i class="fas fa-bed"></i>
+                        <h3>Luxury Accommodation</h3>
+                        <p>Enjoy spacious, comfortable rooms with modern amenities and stunning city or mountain views.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <i class="fas fa-utensils"></i>
+                        <h3>Fine Dining</h3>
+                        <p>Savor exquisite local and international cuisine at our highly-rated restaurant and enjoy complimentary breakfast.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Prime Location</h3>
+                        <p>Located conveniently in Mbale City, providing easy access to local attractions and business centers.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <i class="fas fa-handshake"></i>
+                        <h3>Meetings & Events</h3>
+                        <p>Host your functions, corporate meetings, or special parties in our flexible and fully-equipped venues.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. ABOUT SECTION -->
+        <section id="about">
+            <div class="container about-grid">
+                <div class="about-content">
+                    <h2 class="section-heading" style="text-align: left;">Welcome to Mbale's Finest</h2>
+                    <p>The Spot Hotel is more than just a place to stay—it's an experience. Nestled in the heart of Mbale City, we pride ourselves on delivering a blend of traditional Ugandan hospitality with world-class service standards.</p>
+                    <p>Since opening our doors, we have become the go-to destination for travelers seeking comfort, quality, and a memorable stay near the majestic Mount Elgon. Our dedicated team ensures every guest feels at home from the moment they arrive.</p>
+                    <a href="#contact" class="btn btn-secondary" style="margin-top: 20px;">Contact Us</a>
+                </div>
+                <div class="about-images">
+                    <!-- Using one of the uploaded images for the About section visual -->
+                    <img src="img/spot-hotel (11).jpg" alt="Exterior view of The Spot Hotel building">
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. SERVICES SECTION -->
+        <section id="services" class="section-light">
+            <div class="container">
+                <h2 class="section-heading text-center">Our Services & Amenities</h2>
+                <div class="service-list">
+                    <div class="service-item">
+                        <div class="service-icon"><i class="fas fa-wifi"></i></div>
+                        <div>
+                            <h4>High-Speed Wi-Fi</h4>
+                            <p>Complimentary, high-speed internet access available in all rooms and public areas.</p>
+                        </div>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon"><i class="fas fa-parking"></i></div>
+                        <div>
+                            <h4>Secure Parking</h4>
+                            <p>Free and secure on-site parking available 24/7 for all our registered guests.</p>
+                        </div>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon"><i class="fas fa-mug-hot"></i></div>
+                        <div>
+                            <h4>Bar & Lounge</h4>
+                            <p>Relax and unwind with a selection of local and imported beverages and snacks.</p>
+                        </div>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon"><i class="fas fa-concierge-bell"></i></div>
+                        <div>
+                            <h4>24-Hour Service</h4>
+                            <p>Our reception and room service are available around the clock to assist you.</p>
+                        </div>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon"><i class="fas fa-tv"></i></div>
+                        <div>
+                            <h4>Entertainment</h4>
+                            <p>Flat-screen TVs with satellite channels in every room for your entertainment.</p>
+                        </div>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-icon"><i class="fas fa-door-open"></i></div>
+                        <div>
+                            <h4>Daily Housekeeping</h4>
+                            <p>Impeccable daily housekeeping service to ensure your stay is always fresh and clean.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. GALLERY SECTION -->
+        <section id="gallery">
+            <div class="container">
+                <h2 class="section-heading text-center">Photo Gallery</h2>
+                <div class="gallery-grid">
+                    <!-- Gallery Items (using placeholders for visual appeal) -->
+                    <div class="gallery-item"><img src="img/spot-hotel (18).jpg" alt="Hotel Standard Room" onclick="openLightbox('https://placehold.co/900x600/8B4513/FFFFFF?text=Standard+Room')"></div>
+                    <div class="gallery-item"><img src="img/spot-hotel (13).jpg" alt="Hotel Dining Area" onclick="openLightbox('https://placehold.co/900x600/FFD700/8B4513?text=Dining+Area')"></div>
+                    <div class="gallery-item"><img src="img/spot-hotel (12).jpg" alt="Hotel Executive Suite" onclick="openLightbox('https://placehold.co/900x600/8B4513/FFFFFF?text=Executive+Suite')"></div>
+                    <div class="gallery-item"><img src="img/caption (5).jpg" alt="Hotel Conference Hall" onclick="openLightbox('https://placehold.co/900x600/FFD700/8B4513?text=Conference+Hall')"></div>
+                    <div class="gallery-item"><img src="img/spot-hotel (14).jpg" alt="Hotel Exterior at Night" onclick="openLightbox('https://placehold.co/900x600/8B4513/FFFFFF?text=Exterior+Night')"></div>
+                    <div class="gallery-item"><img src="img/images (9).jpg" alt="Hotel Reception" onclick="openLightbox('https://placehold.co/900x600/FFD700/8B4513?text=Reception')"></div>
+                    <div class="gallery-item"><img src="img/spot-hotel (18).jpg" alt="Hotel Standard Room" onclick="openLightbox('https://placehold.co/900x600/8B4513/FFFFFF?text=Standard+Room')"></div>
+                    <div class="gallery-item"><img src="img/spot-hotel (13).jpg" alt="Hotel Dining Area" onclick="openLightbox('https://placehold.co/900x600/FFD700/8B4513?text=Dining+Area')"></div>
+                    <div class="gallery-item"><img src="img/spot-hotel (12).jpg" alt="Hotel Executive Suite" onclick="openLightbox('https://placehold.co/900x600/8B4513/FFFFFF?text=Executive+Suite')"></div>
+                    <div class="gallery-item"><img src="img/caption (5).jpg" alt="Hotel Conference Hall" onclick="openLightbox('https://placehold.co/900x600/FFD700/8B4513?text=Conference+Hall')"></div>
+                    <div class="gallery-item"><img src="img/spot-hotel (14).jpg" alt="Hotel Exterior at Night" onclick="openLightbox('https://placehold.co/900x600/8B4513/FFFFFF?text=Exterior+Night')"></div>
+                    <div class="gallery-item"><img src="img/images (9).jpg" alt="Hotel Reception" onclick="openLightbox('https://placehold.co/900x600/FFD700/8B4513?text=Reception')"></div>
+                    <div class="gallery-item"><img src="img/spot-hotel (18).jpg" alt="Hotel Standard Room" onclick="openLightbox('https://placehold.co/900x600/8B4513/FFFFFF?text=Standard+Room')"></div>
+                    <div class="gallery-item"><img src="img/spot-hotel (13).jpg" alt="Hotel Dining Area" onclick="openLightbox('https://placehold.co/900x600/FFD700/8B4513?text=Dining+Area')"></div>
+                    <div class="gallery-item"><img src="img/spot-hotel (12).jpg" alt="Hotel Executive Suite" onclick="openLightbox('https://placehold.co/900x600/8B4513/FFFFFF?text=Executive+Suite')"></div>
+                    <div class="gallery-item"><img src="img/caption (5).jpg" alt="Hotel Conference Hall" onclick="openLightbox('https://placehold.co/900x600/FFD700/8B4513?text=Conference+Hall')"></div>
+                    <div class="gallery-item"><img src="img/spot-hotel (14).jpg" alt="Hotel Exterior at Night" onclick="openLightbox('https://placehold.co/900x600/8B4513/FFFFFF?text=Exterior+Night')"></div>
+                    <div class="gallery-item"><img src="img/images (9).jpg" alt="Hotel Reception" onclick="openLightbox('https://placehold.co/900x600/FFD700/8B4513?text=Reception')"></div>
+                    <div class="gallery-item"><img src="img/spot-hotel (18).jpg" alt="Hotel Standard Room" onclick="openLightbox('https://placehold.co/900x600/8B4513/FFFFFF?text=Standard+Room')"></div>
+                    <div class="gallery-item"><img src="img/spot-hotel (13).jpg" alt="Hotel Dining Area" onclick="openLightbox('https://placehold.co/900x600/FFD700/8B4513?text=Dining+Area')"></div>
+                    <div class="gallery-item"><img src="img/spot-hotel (12).jpg" alt="Hotel Executive Suite" onclick="openLightbox('https://placehold.co/900x600/8B4513/FFFFFF?text=Executive+Suite')"></div>
+                    <div class="gallery-item"><img src="img/caption (5).jpg" alt="Hotel Conference Hall" onclick="openLightbox('https://placehold.co/900x600/FFD700/8B4513?text=Conference+Hall')"></div>
+                    <div class="gallery-item"><img src="img/spot-hotel (14).jpg" alt="Hotel Exterior at Night" onclick="openLightbox('https://placehold.co/900x600/8B4513/FFFFFF?text=Exterior+Night')"></div>
+                    <div class="gallery-item"><img src="img/images (9).jpg" alt="Hotel Reception" onclick="openLightbox('https://placehold.co/900x600/FFD700/8B4513?text=Reception')"></div>
+                    <div class="gallery-item"><img src="img/spot-hotel (18).jpg" alt="Hotel Standard Room" onclick="openLightbox('https://placehold.co/900x600/8B4513/FFFFFF?text=Standard+Room')"></div>
+                    <div class="gallery-item"><img src="img/spot-hotel (13).jpg" alt="Hotel Dining Area" onclick="openLightbox('https://placehold.co/900x600/FFD700/8B4513?text=Dining+Area')"></div>
+                    <div class="gallery-item"><img src="img/spot-hotel (12).jpg" alt="Hotel Executive Suite" onclick="openLightbox('https://placehold.co/900x600/8B4513/FFFFFF?text=Executive+Suite')"></div>
+                    <div class="gallery-item"><img src="img/caption (5).jpg" alt="Hotel Conference Hall" onclick="openLightbox('https://placehold.co/900x600/FFD700/8B4513?text=Conference+Hall')"></div>
+                    <div class="gallery-item"><img src="img/spot-hotel (14).jpg" alt="Hotel Exterior at Night" onclick="openLightbox('https://placehold.co/900x600/8B4513/FFFFFF?text=Exterior+Night')"></div>
+                    <div class="gallery-item"><img src="img/images (9).jpg" alt="Hotel Reception" onclick="openLightbox('https://placehold.co/900x600/FFD700/8B4513?text=Reception')"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox Modal -->
+        <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+            <span class="lightbox-close">&times;</span>
+            <img class="lightbox-content" id="lightbox-img">
+        </div>
+
+        <!-- 7. BOOKING SECTION -->
+        <section id="booking" class="section-light">
+            <div class="container">
+                <h2 class="section-heading text-center">Secure Your Stay</h2>
+                <div class="form-card">
+                    <form id="bookingForm" onsubmit="handleBooking(event)">
+                        <div class="form-grid-booking">
+                            <div class="form-group">
+                                <label for="b-name">Full Name</label>
+                                <input type="text" id="b-name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="b-email">Email Address</label>
+                                <input type="email" id="b-email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="checkInDate">Check-in Date</label>
+                                <input type="date" id="checkInDate" name="checkInDate" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="checkOutDate">Check-out Date</label>
+                                <input type="date" id="checkOutDate" name="checkOutDate" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="roomType">Room Type</label>
+                                <select id="roomType" name="roomType" required>
+                                    <option value="">Select Room Type</option>
+                                    <option value="Standard">Standard Room</option>
+                                    <option value="Executive">Executive Suite</option>
+                                    <option value="Deluxe">Deluxe Room</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="guests">Number of Guests</label>
+                                <input type="number" id="guests" name="guests" min="1" max="10" required>
+                            </div>
+                        </div>
+                        <div class="form-group" style="grid-column: 1 / -1;">
+                            <label for="b-message">Special Requests (Optional)</label>
+                            <textarea id="b-message" name="message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="display: block; width: 100%; margin-top: 10px;">Confirm Booking</button>
+                        <div id="bookingMessage" class="message-box hidden"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. CONTACT SECTION -->
+        <section id="contact">
+            <div class="container">
+                <h2 class="section-heading text-center">Get In Touch</h2>
+                <div class="form-grid-contact">
+                    <div class="contact-form-side">
+                        <div class="form-card">
+                            <form id="contactForm" onsubmit="handleContact(event)">
+                                <div class="form-group">
+                                    <label for="c-name">Name</label>
+                                    <input type="text" id="c-name" name="name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="c-email">Email</label>
+                                    <input type="email" id="c-email" name="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="c-subject">Subject</label>
+                                    <input type="text" id="c-subject" name="subject" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="c-message">Message</label>
+                                    <textarea id="c-message" name="message" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-secondary" style="width: 100%;">Send Message</button>
+                                <div id="contactMessage" class="message-box hidden"></div>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="contact-info-side">
+                        <div class="contact-info-card">
+                            <h3>Contact Details</h3>
+                            <div class="info-item">
+                                <i class="fas fa-phone"></i>
+                                <p>+256 772 211 951</p>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-envelope"></i>
+                                <p><a href="mailto:spothoteluganda@gmail.com">spothoteluganda@gmail.com</a></p>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <p>Plot 1-2 Bukonde Lane, Link Road Cell, Namakwekwe, Mbale City, Uganda</p>
+                            </div>
+                            
+                            <h3 style="margin-top: 30px;">Follow Us</h3>
+                            <div class="social-links">
+                                <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                                <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Google Map Embed -->
+                <div class="map-embed">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1988.66551909893!2d34.17042881077732!3d1.080516601243161!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x17761005f7783d73%3A0x673c68383a18a513!2sThe%20Spot%20Hotel%20Mbale%20Uganda!5e0!3m2!1sen!2sca!4v1700000000000!5m2!1sen!2sca" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 8. FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>The Spot Hotel</h4>
+                    <p>Your sanctuary in Mbale. Offering luxury, comfort, and an authentic experience near Mount Elgon.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Our Services</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#booking">Make a Reservation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>Plot 1-2 Bukonde Lane, Mbale City</li>
+                        <li>Phone: +256 772 211 951</li>
+                        <li>Email: spothoteluganda@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 The Spot Hotel. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 9. FLOATING UTILITIES -->
+    <a href="https://wa.me/256772211951" class="whatsapp-float" target="_blank" aria-label="Chat with us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <a href="#home" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <!-- 10. JAVASCRIPT -->
+
+
+    </script>
+    
+    <!-- Link to the external JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>
